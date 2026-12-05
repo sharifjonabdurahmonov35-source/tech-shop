@@ -1,0 +1,196 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.bosh{
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    display: flex;
+    gap: 900px;
+    width: 1500px;
+    height: 80px;
+    background: #1e2539;
+}
+.bosh h1{
+    font-family: sans-serif;
+    font-weight: 800;
+    font-size: 35px;
+    color: rgb(0, 161, 242);
+}
+.bosh button{
+    width: 200px;
+    background: blue;
+    height: 40px;
+    border-radius: 5px;
+    border: none;
+    color: white;
+    font-weight: 800;
+    font-family: sans-serif;
+
+}
+.barcha{
+    width: 1500px;
+    background: #11151f;
+    height: 1000px;
+    
+}
+.barcha nav{
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    margin-top: 20px;
+    gap: 20px;
+    display: flex;
+}
+.barcha ul{
+    list-style: none;
+    align-items: center;
+    text-align: center;
+    display: flex;
+    gap: 10px;
+}
+.barcha ul li{
+    width: 150px;
+    height: 40px;
+    background: blue;
+    padding-top: 10px;
+    border-radius: 10px;
+    cursor: pointer;
+
+}
+
+.barcha ul li a{
+
+    justify-content: center;
+    text-decoration: none;
+        color: white;
+
+}
+main{
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    display: flex;
+     margin-top: 20px;
+    margin-left: -470px;
+
+
+}
+main .bir:nth-child(1){
+    display: flex;
+    margin-top: -300px;
+    gap: 100px;
+    
+}
+main .ikki{
+    display: flex;
+    gap: 100px;
+}
+main .bir div{
+    align-items: start;
+    justify-content: start;
+    text-align: start;
+    border-radius: 30px;
+    width: 230px;
+    height: 320px;
+    background: rgb(23, 38, 52);
+}
+#xatolik {
+    display: none;
+    position: fixed;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    color: white;
+    font-size: 30px;
+    background: red;
+    border-radius: 10px;
+    box-shadow: 0px 0px 50px 0px red;
+}
+main .bir div img{
+    width: 200px;
+    height: 130px;
+    margin-top: 10px;
+    border-radius: 10px;
+    margin-left: 15px;
+}
+main .bir div h3{
+    margin-top: 5px;
+    margin-left: 15px;
+    color: blue;
+    font-family: sans-serif;
+    font-weight: 700;
+}
+main .bir div h2{
+    margin-top: 10px;
+    color: white;
+    font-family: sans-serif;
+    font-weight: 600;
+    font-size: 20px;
+    margin-left: 15px;
+
+
+}
+main .bir div h1{
+    margin-top: 5px;
+    color: green;
+    font-family: sans-serif;
+    font-size: 20px;
+    font-weight: 700;
+    margin-left: 15px;
+
+}
+main .bir div a{
+    text-decoration: none;
+    width: 200px;
+    height: 50px;
+    background: blue;
+    color: white;
+    margin-left: 20px;
+    display: block;  
+    margin-top: 20px; 
+    padding-left: 30px;
+    padding-top: 12px;
+    border-radius: 10px;
+}
+main .bir:nth-child(2){
+    display: flex;
+    margin-top: 400px;
+    margin-left: -900px;
+    gap: 100px;
+}
+main .bir:nth-child(2) div{
+    display: block;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
